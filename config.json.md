@@ -1,6 +1,6 @@
 config.json is a configuration file in the root of your device folder which uses standard JSON formatting. One config.json file is required per each Device.
 
-This config file is meant to be created when the actual hardware is created. It is not editable during a game through the webUI.
+This config file is meant to be created when the actual hardware is created. config.json is the law; it is not editable during a game through the webUI.
 
 
 #### Example config.json
@@ -12,10 +12,10 @@ This config file defines the services that this device will provide, as well as 
 ```
 {
   "services": {
-    "redis",
+    "redis": true,
     "app": { "masterPassword": "rosebud" }
   },
-  "hardware": {
+  "hardware": [
     "button": {
       "name": "Red Button",
       "pin": 13
@@ -32,6 +32,6 @@ This config file defines the services that this device will provide, as well as 
       "name": "Neopixel LED Strip",
       "pin": 12
     }
-  }
+  ]
 }
 ```
