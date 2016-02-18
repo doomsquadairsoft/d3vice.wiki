@@ -15,7 +15,7 @@ The manifest is simply JSON sent within a POST request.
   "hardware": [
     {"type": "button", "name": "green button", "gpio": 3},
     {"type": "button", "name": "red button", "gpio": 5},
-    {"type": "neopixel", "name": "neopixel display", "gpio: 8"}
+    {"type": "neopixel", "name": "neopixel display", "gpio": 8}
   ]
 }
 ```
