@@ -12,7 +12,7 @@ The manifest is simply JSON sent within a POST request.
     "version": 1
   },
   "nodeID": "29834afe83",
-  "profile": "sector",
+  "defaultProfile": "sector",
   "hardware": [
     {"type": "button", "name": "green button", "gpio": 3},
     {"type": "button", "name": "red button", "gpio": 5},
