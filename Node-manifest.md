@@ -1,4 +1,4 @@
-When a device node starts, it must connect to the game server and submit it's hardware features. This way, the gameserver maintains hardare inventory, and is able to display to the field admin the available game input/output features.
+When a D3vice node starts, it must connect to the game server and submit it's hardware features. This way, the gameserver maintains hardare inventory, and is able to display to the field admin the available game input/output features.
 
 The node must also submit to the gameserver a unique ID. The gameserver then stores this game ID and can later use the ID to specify that the specific device should fulfil some role.
 
