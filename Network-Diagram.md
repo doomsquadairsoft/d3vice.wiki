@@ -1,0 +1,1 @@
+![Network diagram. Top down: D3vice nodes, RabbitMQ as MQTT PUB/SUB broker, Gameserver (node.js), API server running fortune.js and connecting to NeDB, Client webapp running Ember.js.](https://ipfs.pics/QmSVaLdbm3TmtepAKJAhz9ToPSfzYBUuq9JiCSMTDPQaEV)
